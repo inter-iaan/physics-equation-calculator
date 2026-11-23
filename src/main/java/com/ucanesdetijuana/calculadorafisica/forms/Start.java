@@ -143,9 +143,6 @@ public class Start extends javax.swing.JFrame {
         jLabel8 = new javax.swing.JLabel();
         jLabel9 = new javax.swing.JLabel();
         jLabel10 = new javax.swing.JLabel();
-        jLabel11 = new javax.swing.JLabel();
-        jLabel12 = new javax.swing.JLabel();
-        jLabel13 = new javax.swing.JLabel();
         jLabel14 = new javax.swing.JLabel();
         jLabel15 = new javax.swing.JLabel();
         Title = new javax.swing.JLabel();
@@ -174,7 +171,7 @@ public class Start extends javax.swing.JFrame {
         jLabel3.setText("Ing. David Nochebuena González");
 
         jLabel4.setFont(new java.awt.Font("Segoe UI Semilight", 0, 14)); // NOI18N
-        jLabel4.setText("Desarrollo de Interfaz Gráfica, Clases Abstractas y Almacenamiento Persistente");
+        jLabel4.setText("Desarrollo de Interfaz Gráfica, Clases Abstractas, Almacenamiento Persistente y Documentación");
 
         jLabel5.setFont(new java.awt.Font("Segoe UI Variable", 1, 16)); // NOI18N
         jLabel5.setText("Téc. Emanuel Alejandro Juárez López");
@@ -192,15 +189,6 @@ public class Start extends javax.swing.JFrame {
 
         jLabel10.setFont(new java.awt.Font("Segoe UI Variable", 1, 16)); // NOI18N
         jLabel10.setText("Edward Sayid Durán Gabriel");
-
-        jLabel11.setFont(new java.awt.Font("Segoe UI Semilight", 0, 14)); // NOI18N
-        jLabel11.setText("Documentación de la Aplicación");
-
-        jLabel12.setFont(new java.awt.Font("Segoe UI Variable", 1, 16)); // NOI18N
-        jLabel12.setText("Bryan Fernando Cetzal Díaz");
-
-        jLabel13.setFont(new java.awt.Font("Segoe UI Variable", 1, 16)); // NOI18N
-        jLabel13.setText("Jhosue Cruz Guillén");
 
         jLabel14.setFont(new java.awt.Font("Segoe UI Symbol", 0, 14)); // NOI18N
         jLabel14.setHorizontalAlignment(javax.swing.SwingConstants.CENTER);
@@ -229,7 +217,6 @@ public class Start extends javax.swing.JFrame {
                         .addGap(21, 21, 21))
                     .addGroup(CreditsLayout.createSequentialGroup()
                         .addGroup(CreditsLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
-                            .addComponent(jLabel11)
                             .addComponent(jLabel7)
                             .addGroup(CreditsLayout.createSequentialGroup()
                                 .addComponent(jLabel6)
@@ -237,14 +224,12 @@ public class Start extends javax.swing.JFrame {
                                 .addGroup(CreditsLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
                                     .addComponent(jLabel5)
                                     .addComponent(jLabel9)
-                                    .addComponent(jLabel12)
-                                    .addComponent(jLabel13)
                                     .addComponent(jLabel10)))
                             .addGroup(CreditsLayout.createSequentialGroup()
                                 .addGap(12, 12, 12)
                                 .addComponent(jLabel8))
                             .addComponent(jLabel4))
-                        .addContainerGap(12, Short.MAX_VALUE))))
+                        .addContainerGap())))
         );
         CreditsLayout.setVerticalGroup(
             CreditsLayout.createParallelGroup(javax.swing.GroupLayout.Alignment.LEADING)
@@ -265,13 +250,7 @@ public class Start extends javax.swing.JFrame {
                 .addComponent(jLabel9, javax.swing.GroupLayout.PREFERRED_SIZE, 22, javax.swing.GroupLayout.PREFERRED_SIZE)
                 .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
                 .addComponent(jLabel10, javax.swing.GroupLayout.PREFERRED_SIZE, 22, javax.swing.GroupLayout.PREFERRED_SIZE)
-                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
-                .addComponent(jLabel11)
-                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
-                .addComponent(jLabel12, javax.swing.GroupLayout.PREFERRED_SIZE, 22, javax.swing.GroupLayout.PREFERRED_SIZE)
-                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED)
-                .addComponent(jLabel13, javax.swing.GroupLayout.PREFERRED_SIZE, 22, javax.swing.GroupLayout.PREFERRED_SIZE)
-                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.UNRELATED)
+                .addPreferredGap(javax.swing.LayoutStyle.ComponentPlacement.RELATED, javax.swing.GroupLayout.DEFAULT_SIZE, Short.MAX_VALUE)
                 .addComponent(jLabel6)
                 .addGap(2, 2, 2)
                 .addComponent(jLabel3)
@@ -483,9 +462,6 @@ public class Start extends javax.swing.JFrame {
     private javax.swing.JLabel Title;
     private javax.swing.JLabel jLabel1;
     private javax.swing.JLabel jLabel10;
-    private javax.swing.JLabel jLabel11;
-    private javax.swing.JLabel jLabel12;
-    private javax.swing.JLabel jLabel13;
     private javax.swing.JLabel jLabel14;
     private javax.swing.JLabel jLabel15;
     private javax.swing.JLabel jLabel2;
